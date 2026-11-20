@@ -19,5 +19,5 @@ int main(){
 			c0++;
 		};
 	}
-	printf(" tong n phan tu: %d \n so phan tu duong: %d \n so phan tu am: %d\n so phan tu la so 0: %d", n, cd, am, c0);
+	printf(" tong n phan tu: %d \n so phan tu duong: %d \n so phan tu am: %d\n so phan tu la so 0: %d", sum, cd, am, c0);
 }
