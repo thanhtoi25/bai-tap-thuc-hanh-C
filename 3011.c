@@ -1,10 +1,6 @@
 #include<stdio.h>
 
-int nhapmang(int a[], int n){
-    for(int i=0; i< n; i++){
-        scanf("%d", &a[i]);
-}
-}
+
 int xuatmang(int a[], int n){
     for(int i=0; i< n; i++){
         printf("%5d", a[i]);
@@ -45,10 +41,8 @@ int nt(int a[], int n){
 }
 }
 int main(){
-    int n;
-    int a[50];
-    scanf("%d", &n);
-    nhapmang(a,n);
+    int n =7;
+    int a[] = {1,2,3,4,5,6,7};
     xuatmang(a,n);
     le(a,n);
     chan(a,n);
